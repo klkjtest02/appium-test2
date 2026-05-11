@@ -76,7 +76,7 @@
     "appium-webdriveragent": "^4.12.1",
     "appium-xcode": "^5.0.0",
     "async-lock": "^1.0.0",
-    "asyncbox": "^2.3.1",
+    "asyncbox": "^6.3.0",
     "bluebird": "^3.5.1",
     "css-selector-parser": "^1.4.1",
     "fancy-log": "^2.0.0",
